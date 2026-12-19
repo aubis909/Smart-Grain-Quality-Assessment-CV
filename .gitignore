@@ -1,0 +1,23 @@
+# Local datasets and sample data
+Datasetss/
+dataset/
+datasets/
+data/
+dataset.txt
+
+# Python environments, caches, and generated model files
+venv/
+.venv*/
+__pycache__/
+*.py[cod]
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Local editor and macOS archive metadata
+.DS_Store
+._*
+
+# Temporary uploaded/test image
+temp_uploaded.jpg
